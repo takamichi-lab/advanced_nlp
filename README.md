@@ -12,6 +12,6 @@
 - 09: Language modeling / 言語モデル
 - 10: Pre-training and Post-training / 事前学習と事後学習
 - 11: Inference and Reasoning / 推論とリーズニング
-- 12: Retrieval and Generation / 検索と拡張生成
+- 12: Guest talk / ゲストトーク
 - 13: Analysis and evaluation / 分析と評価
-- 14: (TBA)
+- 14: Recap / 講義の振り返り
