@@ -8,7 +8,7 @@
 - 05: Lecture about linguistics by Ohara-sensei 
 - 06: Lecture about linguistics by Ohara-sensei 
 - 07: Lecture about linguistics by Ohara-sensei 
-- 08: Introduction of natural language processing / 自然言語処理のイントロダクション
+- [08: Introduction of natural language processing / 自然言語処理のイントロダクション](https://github.com/takamichi-lab/advanced_nlp/blob/main/2026/08%20-%20Introduction%20of%20natural%20language%20processing.pdf)
 - 09: Language modeling / 言語モデル
 - 10: Pre-training and Post-training / 事前学習と事後学習
 - 11: Inference and Reasoning / 推論とリーズニング
